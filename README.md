@@ -4,11 +4,11 @@ A modern personal portfolio website for Vishva K S, a Java-focused developer and
 
 ## Live Demo
 
-[View Portfolio](https://vishva1605.github.io/portfolio/)
+[View Portfolio](https://vishva1605.github.io/my-portfolio/)
 
 ## Repository
 
-[github.com/Vishva1605/portfolio](https://github.com/Vishva1605/portfolio)
+[github.com/Vishva1605/my-portfolio](https://github.com/Vishva1605/my-portfolio)
 
 ## Features
 
@@ -49,8 +49,8 @@ A modern personal portfolio website for Vishva K S, a Java-focused developer and
 Clone the repository:
 
 ```bash
-git clone https://github.com/Vishva1605/portfolio.git
-cd portfolio
+git clone https://github.com/Vishva1605/my-portfolio.git
+cd my-portfolio
 ```
 
 Open `index.html` in your browser.
@@ -71,7 +71,7 @@ Folder: / (root)
 After saving, the portfolio will be available at:
 
 ```text
-https://vishva1605.github.io/portfolio/
+https://vishva1605.github.io/my-portfolio/
 ```
 
 ## Contact
